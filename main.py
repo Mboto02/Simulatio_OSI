@@ -85,7 +85,7 @@ def decapsulation(data):
 
 
 # PROGRAMME PRINCIPAL
-message = "Bonjour Grace"
+message = "Bonjour Grace Mboto"
 
 data_envoye = encapsulation(message)
 decapsulation(data_envoye)
